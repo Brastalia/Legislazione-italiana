@@ -1,29 +1,29 @@
 {
-  "controllato_utc": "2026-12-04T06:08:54.031079+00:00",
+  "controllato_utc": "2026-12-05T14:30:59.709236+00:00",
   "fonti": [
     {
       "fonte": "normattiva",
       "url": "https://www.normattiva.it/",
-      "raggiungibile": false,
-      "errore": "<urlopen error timed out>"
+      "status": 200,
+      "raggiungibile": true
     },
     {
       "fonte": "open-data",
       "url": "https://dati.normattiva.it/",
-      "raggiungibile": false,
-      "errore": "<urlopen error timed out>"
+      "status": 200,
+      "raggiungibile": true
     },
     {
       "fonte": "gazzetta-ufficiale",
       "url": "https://www.gazzettaufficiale.it/",
-      "raggiungibile": false,
-      "errore": "<urlopen error timed out>"
+      "status": 200,
+      "raggiungibile": true
     },
     {
       "fonte": "legislazione-regionale",
       "url": "https://www.normattiva.it/legislazioneRegionale",
-      "raggiungibile": false,
-      "errore": "<urlopen error timed out>"
+      "status": 200,
+      "raggiungibile": true
     }
   ],
   "nota": "Monitor disponibilità, NON aggiornamento delle leggi"
